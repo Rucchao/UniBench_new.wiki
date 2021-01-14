@@ -15,6 +15,8 @@ To run UniBench from the source, follow the following steps:
         
       `$ sbt-mem 8192 "runMain Unibench1_0"`
 
+     Check Unibench folders to find the generated dataset.
+
    4. Run a power test using UniBench in an MMDB
 
       `java -jar Unibench.jar MMDB`
