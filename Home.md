@@ -3,6 +3,12 @@ Welcome to the UniBench wiki!
 To build UniBench from source, follow the following steps:
    1. Clone UniBench with Git and change the working directory:
 
-      `$ git clone https://github.com/jiahenglu/UniBench2.git`
+      `$ git clone https://github.com/Rucchao/UniBench_new.git`
 
-      `$ cd UniBench2`
+      `$ cd UniBench_new`
+
+   2. Restore dependencies and compile UniBench:
+
+      `$ cd ../UniBench`
+
+      `$ sbt compile`
