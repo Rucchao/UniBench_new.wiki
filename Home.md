@@ -11,11 +11,11 @@ To run UniBench from the source, follow the following steps:
 
       `$ sbt compile`
 
-   3. Generate data using UniBench:
+   3. Generate data using UniBench (the generated dataset is under the Unibench folder):
         
       `$ sbt-mem 8192 "runMain Unibench1_0"`
 
-     Check Unibench folders to find the generated dataset.
+     
 
    4. Run a power test using UniBench in an MMDB
 
