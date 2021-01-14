@@ -1,6 +1,6 @@
 Welcome to the UniBench wiki!
 
-To build UniBench from source, follow the following steps:
+To run UniBench from the source, follow the following steps:
    1. Clone UniBench with Git and change the working directory:
 
       `$ git clone https://github.com/Rucchao/UniBench_new.git`
