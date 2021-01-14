@@ -9,6 +9,8 @@ To build UniBench from source, follow the following steps:
 
    2. Restore dependencies and compile UniBench:
 
-      `$ cd ../UniBench`
-
       `$ sbt compile`
+
+   3. Generate data using UniBench:
+        
+      `$ sbt-mem 8192 "runMain Unibench1_0"`
