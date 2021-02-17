@@ -11,12 +11,14 @@ To run UniBench from the source, follow the following steps:
 
       `$ sbt compile`
 
-   3. Generate data using UniBench (the generated dataset is under the Unibench folder):
+   3. Generate data using UniBench (configure the scale factor in unibench_params.ini, e.g., 1, 3, and 10, the generated dataset is under the Unibench folder):
         
       `$ sbt-mem 8192 "runMain Unibench1_0"`
 
-     
+   4. Load the data using the importing script, e.g, ArangoDB:
+        
+     `$ ./DataImporting_ArangoDB.sh
 
-   4. Run a power test using UniBench in an MMDB
+   5. Run a power test using UniBench in an MMDB
 
       `java -jar Unibench.jar MMDB`
