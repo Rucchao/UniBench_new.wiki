@@ -15,9 +15,9 @@ To run UniBench from the source, follow the following steps:
         
       `$ sbt-mem 8192 "runMain Unibench1_0"`
 
-   4. Load the data using the importing script, e.g, ArangoDB:
-        
-     `$ ./DataImporting_ArangoDB.sh`
+   4. Load the data using the importing script, e.g, ArangoDB
+
+      `$ ./DataImporting_ArangoDB.sh`
 
    5. Run a power test using UniBench in an MMDB
 
