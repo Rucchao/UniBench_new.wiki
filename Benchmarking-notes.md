@@ -1,4 +1,4 @@
-* larger datasets with SF10 and SF30 can be found at https://github.com/HY-UDBMS/UniBench/releases/tag/data.
+* New datasets with RDF data in SF1, SF10 and SF30 can be found at https://github.com/Rucchao/UniBench_new/releases.
 
 * for the UniBench schema in the DAPD 2019 journal paper, the tag table and the product table use the same data of Product.csv, the productId has the one-to-one mapping to the tagid. The hasInterest relation is removed since the queries do not involve it.
 
