@@ -19,6 +19,6 @@ To run UniBench from the source, follow the following steps:
 
       `$ ./DataImporting_ArangoDB.sh`
 
-   5. Run a power test using UniBench in an MMDB
+   5. Run a power test using UniBench in an MMDB, e.g, ArangoDB
 
-      `java -jar Unibench.jar MMDB`
+      sbt "runMain Executor ArangoDB Q1"
