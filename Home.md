@@ -21,4 +21,4 @@ To run UniBench from the source, follow the following steps:
 
    5. Run a power test using UniBench in an MMDB, e.g, ArangoDB
 
-      sbt "runMain Executor ArangoDB Q1"
+      `$ sbt "runMain Executor ArangoDB Q1"`
